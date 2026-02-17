@@ -11,9 +11,15 @@
   "dependencies": {
     "firebase": "^12.8.0",
     "firebase-admin": "^13.6.0",
+<<<<<<< HEAD
     "next": "^16.1.6",
     "react": "^19.2.3",
     "react-dom": "^19.2.3"
+=======
+    "next": "16.1.6",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+>>>>>>> 3eaebdf894f50bb0b157c912dfa8b2355621368e
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
